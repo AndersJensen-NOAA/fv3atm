@@ -9,7 +9,7 @@
 [submodule "ccpp/physics"]
   path = ccpp/physics
 	url = https://github.com/AndersJensen-NOAA/ccpp-physics
-	branch = claude/tender-bell-y5ueuy
+	branch = test/tempo-pr424-pr407
 [submodule "upp"]
   path = upp
 	url = https://github.com/AndersJensen-NOAA/UPP
